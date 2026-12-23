@@ -2105,6 +2105,7 @@ int add_satip_server(char *host, int port, int fe, uint8_t delsys,
         ad->sys[1] = SYS_DVBT;
     if (ad->sys[0] == SYS_DVBC2)
         ad->sys[1] = SYS_DVBC_ANNEX_A;
+    sip->main_sys = ad->sys[0];
     sip->addpids = 1;
     sip->setup_pids = 0;
     sip->tcp_size = 0;
